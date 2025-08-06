@@ -1,0 +1,18 @@
+@charset "utf-8";
+
+table{
+    text-align: center;
+}
+
+table #room{
+    font-weight: bold;
+}
+
+tr td:nth-of-type(1){
+    font-weight: bold   ;
+}
+
+table #info{
+    font: 18px/2.5 "arial";
+    font-weight: bold;
+}
